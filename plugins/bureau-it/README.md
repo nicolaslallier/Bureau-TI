@@ -31,7 +31,7 @@ Ces garde-fous sont des consignes, pas des blocages techniques. L'imbrication d�
 
 L'orchestrateur lance les autres rôles avec l'outil `Agent`, déclaré dans son en-tête. S'il répond qu'il n'a que des outils de lecture :
 
-1. Vérifie la version installée du plugin dans Claude Code (`/plugin`) : il faut la 0.2.0 ou plus. Une copie plus ancienne n'a pas l'outil `Agent`.
+1. Vérifie la version installée du plugin dans Claude Code (`/plugin`) : il faut qu'il soit à jour et que l'ancien `bureau-dev` ne soit plus installé (voir la note de migration du README du dépôt). Une copie plus ancienne n'a pas l'outil `Agent`.
 2. Mets Claude Code à jour (`claude update`). L'outil s'appelait `Task` avant la version 2.1.63.
 3. Vérifie que `CLAUDE_CODE_MAX_SUBAGENT_SPAWN_DEPTH` n'est pas à `1` et qu'aucune règle `permissions.deny` ne bloque `Agent`.
 4. En attendant, `/bureau-it:bureau <ta demande>` fonctionne dans n'importe quelle session : c'est la session principale qui lance les agents.
