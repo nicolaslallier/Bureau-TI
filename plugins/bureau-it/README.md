@@ -2,9 +2,16 @@
 
 Une équipe de 34 agents spécialisés, rédigés en français, qui couvre le cycle complet de développement.
 
+## Installation
+
+```
+/plugin marketplace add nicolaslallier/Bureau-TI
+/plugin install bureau-it@bureau-ti
+```
+
 ## Utilisation
 
-- `/bureau <ta demande>` — fait passer la demande par le bureau : l'orchestrateur choisit les rôles, puis chaque agent intervient à son tour.
+- `/bureau-it:bureau <ta demande>` — fait passer la demande par le bureau : l'orchestrateur choisit les rôles, puis chaque agent intervient à son tour.
 - `claude --agent bureau-it:orchestrateur` — démarre Claude Code avec l'orchestrateur comme agent principal : il planifie puis lance lui-même les autres agents.
 - « Fais la rétrospective du bureau » — l'auditeur révise le travail des agents sur un dossier et te propose des améliorations au Bureau. Il ne modifie rien lui-même.
 - Ou appelle un rôle directement : « demande à l'architecte de données de… », « fais réviser ça par le reviewer ».

@@ -2,7 +2,7 @@
   "name": "bureau-ti",
   "owner": { "name": "Nicolas Lallier" },
   "metadata": {
-    "description": "Marketplace personnel de plugins Claude Code du Bureau TI."
+    "description": "Marketplace personnelle de plugins Claude Code du Bureau TI."
   },
   "plugins": [
     {
