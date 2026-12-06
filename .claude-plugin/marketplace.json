@@ -1,0 +1,15 @@
+{
+  "name": "bureau-ti",
+  "owner": { "name": "Nicolas Lallier" },
+  "metadata": {
+    "description": "Marketplace personnel de plugins Claude Code du Bureau TI."
+  },
+  "plugins": [
+    {
+      "name": "bureau-dev",
+      "description": "Bureau de développement : une équipe complète d'agents (direction, architectes, analystes, développeurs, qualité, documentation) coordonnée par un orchestrateur.",
+      "version": "0.6.0",
+      "source": "./plugins/bureau-dev"
+    }
+  ]
+}

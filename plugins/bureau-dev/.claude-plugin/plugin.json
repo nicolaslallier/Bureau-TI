@@ -1,0 +1,15 @@
+{
+  "name": "bureau-dev",
+  "version": "0.6.0",
+  "description": "Bureau de développement : une équipe complète d'agents (direction, architectes, analystes, développeurs, qualité, documentation) coordonnée par un orchestrateur.",
+  "author": {
+    "name": "Nicolas"
+  },
+  "keywords": [
+    "agents",
+    "architecture",
+    "analyse",
+    "developpement",
+    "orchestration"
+  ]
+}
