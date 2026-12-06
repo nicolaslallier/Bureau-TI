@@ -54,14 +54,16 @@ Les agents s'adaptent à trois contextes : assurance (travail), projet personnel
 | Agent | Rôle | À utiliser pour |
 |---|---|---|
 | `architecte-entreprise` | Architecte d'entreprise | Analyse d'alignement (capacités touchées, applications touchées, écarts aux principes) |
-| `architecte-affaires` | Architecte d'affaires | Carte de capacités (niveaux 1 à 3) avec évaluation de maturité |
-| `architecte-solution` | Architecte de solution | Document d'architecture de solution (contexte, conteneurs, composants — modèle C4, diagrammes Mermaid) |
-| `architecte-logiciel` | Architecte logiciel | Conception logicielle (modules, dépendances, diagrammes de composants et de séquence) |
-| `architecte-donnees` | Architecte de données | Modèles de données (diagrammes ER en Mermaid, dictionnaire de données) |
-| `architecte-integration` | Architecte d'intégration | Carte des flux d'intégration |
+| `architecte-affaires` | Architecte d'affaires | Carte de capacités (niveaux 1 à 3, vue ArchiMate 3.2 Capability Map) avec évaluation de maturité |
+| `architecte-solution` | Architecte de solution | Document d'architecture de solution (contexte, structure applicative, déploiement — vues ArchiMate 3.2 en PlantUML) |
+| `architecte-logiciel` | Architecte logiciel | Conception logicielle (modules et dépendances en vue ArchiMate 3.2 Application Structure; diagrammes de séquence UML en PlantUML au besoin) |
+| `architecte-donnees` | Architecte de données | Modèles de données (vue ArchiMate 3.2 Information Structure, diagrammes ER en PlantUML, dictionnaire de données) |
+| `architecte-integration` | Architecte d'intégration | Carte des flux d'intégration (vue ArchiMate 3.2 Application Cooperation) |
 | `architecte-securite` | Architecte de sécurité | Modèle de menaces (actifs, menaces, contrôles, risque résiduel) |
-| `architecte-infrastructure` | Architecte d'infrastructure et infonuagique | Architecture de déploiement (diagramme, environnements, dimensionnement) |
-| `architecte-ia` | Architecte IA | Architecture IA (flux de données, modèles, composants de récupération, garde-fous) |
+| `architecte-infrastructure` | Architecte d'infrastructure et infonuagique | Architecture de déploiement (vues ArchiMate 3.2 Technology et Implementation and Deployment, environnements, dimensionnement) |
+| `architecte-ia` | Architecte IA | Architecture IA (flux de données, modèles, composants de récupération, garde-fous — vues ArchiMate 3.2 en PlantUML) |
+
+Les neuf architectes modélisent en ArchiMate 3.2, en PlantUML (`!include <archimate/Archimate>`), dans tous les contextes, projets personnels compris.
 
 ### Analyse
 
