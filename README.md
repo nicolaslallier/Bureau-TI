@@ -11,6 +11,19 @@ Dans Claude Code :
 /plugin install bureau-it@bureau-ti
 ```
 
+## Migration depuis bureau-dev
+
+Le plugin s'appelait avant `bureau-dev`. Si l'ancien reste installé à côté de `bureau-it`, les 34 rôles apparaissent en double (`bureau-dev:*` et `bureau-it:*`) et on risque de lancer la mauvaise copie. Désinstalle-le d'abord :
+
+```
+/plugin uninstall bureau-dev@<marketplace-d-origine>
+/plugin uninstall bureau-dev@bureau-dev        # exemple : marketplace locale nommée bureau-dev
+/plugin marketplace remove bureau-dev          # facultatif : retire l'ancienne marketplace
+/plugin install bureau-it@bureau-ti
+```
+
+Mets ensuite à jour les notes, scripts et alias qui citent l'ancien nom : `bureau-dev:<rôle>` devient `bureau-it:<rôle>`, `/bureau-dev:bureau` devient `/bureau-it:bureau` et `claude --agent bureau-dev:orchestrateur` devient `claude --agent bureau-it:orchestrateur`.
+
 ## Utilisation
 
 - Dans une session : `/bureau-it:bureau <demande>`
