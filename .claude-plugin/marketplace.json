@@ -8,7 +8,7 @@
     {
       "name": "bureau-it",
       "description": "Bureau de développement : une équipe complète d'agents (direction, architectes, analystes, développeurs, qualité, documentation) coordonnée par un orchestrateur.",
-      "version": "0.10.0",
+      "version": "0.11.0",
       "source": "./plugins/bureau-it"
     }
   ]
