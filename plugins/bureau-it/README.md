@@ -36,6 +36,18 @@ L'orchestrateur lance les autres rôles avec l'outil `Agent`, déclaré dans son
 3. Vérifie que `CLAUDE_CODE_MAX_SUBAGENT_SPAWN_DEPTH` n'est pas à `1` et qu'aucune règle `permissions.deny` ne bloque `Agent`.
 4. En attendant, `/bureau-it:bureau <ta demande>` fonctionne dans n'importe quelle session : c'est la session principale qui lance les agents.
 
+### TDD strict et plugin superpowers
+
+Les cinq développeurs (`dev-backend`, `dev-frontend`, `dev-donnees`, `dev-devops`, `dev-ia`) travaillent en TDD strict : un test vu en échec pour la bonne raison avant toute ligne de code de production, puis le code minimal, puis la refactorisation au vert. Un bogue commence par un test qui le reproduit. Chaque remise de dev contient une ligne « Preuve TDD » (test, échec observé, passage au vert, suite exécutée, exceptions justifiées) que le reviewer contrôle : un comportement sans test est un constat Bloquant.
+
+Les devs chargent eux-mêmes les skills du plugin [superpowers](https://github.com/obra/superpowers) : `test-driven-development`, `systematic-debugging` (cause racine avant tout correctif) et `verification-before-completion` (rien n'est « terminé » sans preuve exécutée). Installe-le pour en profiter :
+
+```
+/plugin install superpowers@claude-plugins-official
+```
+
+Sans superpowers, les devs appliquent les mêmes règles telles qu'écrites dans leur fichier et le signalent dans leur remise.
+
 Les agents s'adaptent à trois contextes : assurance (travail), projet personnel, générique.
 
 ## L'équipe
