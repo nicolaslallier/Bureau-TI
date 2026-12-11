@@ -18,7 +18,7 @@ Une équipe de 34 agents spécialisés, rédigés en français, qui couvre le cy
 
 ### Consultations entre agents
 
-Un agent peut poser une question à un autre rôle pendant son mandat : un dev demande une précision à un architecte, le chef de projet interroge le PO. Les règles sont dans la section « Règles communes » de chaque agent :
+Un agent peut poser une question à un autre rôle pendant son mandat : un dev demande une précision à un architecte, le chef de projet interroge le PO. L'essentiel des règles est dans la section « Règles communes » de chaque agent, et la procédure complète dans `skills/bureau/references/consultation.md` :
 
 - la consultation sert à obtenir une réponse, pas à déléguer le livrable;
 - l'agent consulté répond brièvement, ne modifie aucun fichier et ne consulte personne d'autre (pas de chaîne ni de boucle);
@@ -135,10 +135,31 @@ Réglés dans l'en-tête de chaque agent (`model`, `effort`).
 | Rôles | Modèle | Niveau |
 |---|---|---|
 | Orchestrateur, architectes, reviewer, auditeur | `inherit` (celui de la session) | `high` |
-| Sponsor | `inherit` | `medium` |
-| Spécialistes (DevOps, Git, réseau, Apple, infrastructure) | `inherit` | `medium` |
+| Sponsor, spécialistes (DevOps, Git, réseau, Apple, infrastructure) | `sonnet` | `medium` |
 | PO, chef de projet, analystes, développeurs, testeur, rédacteur | `sonnet` | `medium` |
 
 ## Personnalisation
 
-Chaque agent est un fichier dans `agents/`. Les règles partagées (langue, contextes, format de remise) sont répétées à la fin de chaque fichier. Les parcours types sont dans `skills/bureau/SKILL.md`.
+Chaque agent est un fichier dans `agents/`. Les règles partagées essentielles (langue, contextes, format de remise) sont répétées à la fin de chaque fichier. Les parcours types sont dans `skills/bureau/SKILL.md`.
+
+Les consignes détaillées sont dans `skills/bureau/references/`, et ne sont lues qu'au besoin :
+
+| Fichier | Contenu | Lu par |
+|---|---|---|
+| `boucles-et-controles.md` | Étapes 4 à 6 du déroulement en version complète (exécution, points de contrôle, boucles de correction) | la session principale, avant une correction, une question ou une contradiction |
+| `consultation.md` | Procédure complète de consultation entre rôles | un agent, avant sa première consultation |
+| `archimate.md` | Standard ArchiMate 3.2 commun aux neuf architectes | un architecte, avant de produire ou de réviser une vue |
+| `equipe.md` | Présentation de l'équipe | la session principale, quand on demande qui compose le Bureau |
+
+## Économie de tokens
+
+Le Bureau est conçu pour ne charger que ce qui sert :
+
+- les descriptions d'agents tiennent en une phrase, sans exemples : elles sont chargées dans toutes les sessions;
+- les consignes longues sont dans `references/` et ne sont lues qu'au moment où elles servent;
+- un parcours type de trois rôles ou moins est planifié directement par la session principale, sans orchestrateur;
+- les remises circulent par leur chemin de fichier (`docs/bureau/<initiative>/remises/`), pas recopiées dans les mandats;
+- une contre-revue porte sur le diff et la liste des constats, pas sur tout le livrable;
+- l'auditeur part des remises et n'interroge les transcriptions que de façon ciblée.
+
+Vérifie aussi que l'ancien plugin `bureau-dev` n'est plus installé (voir la note de migration du README du dépôt) : sinon, les 34 descriptions sont chargées en double dans chaque session.
