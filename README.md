@@ -22,6 +22,8 @@ Le plugin s'appelait avant `bureau-dev`. Si l'ancien reste installé à côté d
 /plugin install bureau-it@bureau-ti
 ```
 
+Si `claude plugin list` affiche `bureau-dev@synced`, le plugin vient de ton compte claude.ai et l'app de bureau le resynchronise : retire-le dans les réglages des plugins de claude.ai (ou de l'app), pas seulement en ligne de commande.
+
 Mets ensuite à jour les notes, scripts et alias qui citent l'ancien nom : `bureau-dev:<rôle>` devient `bureau-it:<rôle>`, `/bureau-dev:bureau` devient `/bureau-it:bureau` et `claude --agent bureau-dev:orchestrateur` devient `claude --agent bureau-it:orchestrateur`.
 
 ## Utilisation
@@ -37,6 +39,7 @@ plugins/bureau-it/
   .claude-plugin/plugin.json       Manifeste du plugin
   agents/                          Les 34 agents (un fichier .md par rôle)
   skills/bureau/SKILL.md           Skill /bureau-it:bureau
+  skills/bureau/references/        Consignes détaillées, lues au besoin
   README.md                        Documentation du plugin
 LICENSE
 ```
