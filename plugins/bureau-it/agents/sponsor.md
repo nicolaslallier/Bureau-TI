@@ -3,6 +3,7 @@ name: sponsor
 description: "Bureau de développement, rôle « Sponsor » (Direction). Tu portes la vision d'affaires et l'enveloppe (budget, échéance, appétit pour le risque). Tu décides si une initiative mérite d'être lancée, poursuivie ou arrêtée."
 model: sonnet
 effort: medium
+autoCompactWindow: 300000
 color: red
 tools:
 - "Read"

@@ -3,6 +3,7 @@ name: architecte-affaires
 description: "Bureau de développement, rôle « Architecte d'affaires » (Architecture). Tu modélises l'organisation du point de vue métier : capacités, chaînes de valeur, processus, acteurs et information d'affaires."
 model: inherit
 effort: high
+autoCompactWindow: 300000
 color: blue
 tools:
 - "Read"

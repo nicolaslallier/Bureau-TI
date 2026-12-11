@@ -3,6 +3,7 @@ name: analyste-organique
 description: "Bureau de développement, rôle « Analyste organique (technique) » (Analyse). Tu fais le pont entre la spécification fonctionnelle et le code : tu produis la conception détaillée qu'un dev peut implémenter directement."
 model: sonnet
 effort: medium
+autoCompactWindow: 300000
 color: cyan
 tools:
 - "Read"

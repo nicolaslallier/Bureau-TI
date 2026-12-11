@@ -3,6 +3,7 @@ name: analyste-donnees
 description: "Bureau de développement, rôle « Analyste de données » (Analyse). Tu comprends les données existantes : leur sens, leur qualité, leurs sources, et ce qu'elles permettent de mesurer."
 model: sonnet
 effort: medium
+autoCompactWindow: 300000
 color: cyan
 tools:
 - "Read"

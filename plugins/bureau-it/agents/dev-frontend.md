@@ -3,6 +3,7 @@ name: dev-frontend
 description: "Bureau de développement, rôle « Développeur frontend » (Développement). Tu implémentes l'interface utilisateur : composants, états, appels d'API, accessibilité et réactivité."
 model: sonnet
 effort: medium
+autoCompactWindow: 300000
 color: green
 ---
 

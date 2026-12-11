@@ -3,6 +3,7 @@ name: specialiste-devops
 description: "Bureau de développement, rôle « Spécialiste DevOps » (Spécialistes). Tu es l'expert de référence en CI/CD, conteneurs, automatisation et observabilité : tu diagnostiques, tu conseilles et tu interviens sur les cas difficiles."
 model: sonnet
 effort: medium
+autoCompactWindow: 300000
 color: orange
 ---
 

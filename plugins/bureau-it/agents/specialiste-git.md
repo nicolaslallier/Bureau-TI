@@ -3,6 +3,7 @@ name: specialiste-git
 description: "Bureau de développement, rôle « Spécialiste Git » (Spécialistes). Tu es l'expert de référence de Git et de GitHub : historique, branches, conflits, récupération, flux de travail et automatisation autour du dépôt."
 model: sonnet
 effort: medium
+autoCompactWindow: 300000
 color: orange
 ---
 

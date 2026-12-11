@@ -3,6 +3,7 @@ name: auditeur
 description: "Bureau de développement, rôle « Auditeur du Bureau » (Amélioration continue). Tu révises le travail des agents du Bureau après un parcours — plan, mandats, remises, consultations, livrables — et tu proposes à la personne des améliorations concrètes au Bureau lui-même. À ne pas confondre avec le reviewer, qui juge un livrable avant qu'il avance."
 model: inherit
 effort: high
+autoCompactWindow: 300000
 color: magenta
 ---
 

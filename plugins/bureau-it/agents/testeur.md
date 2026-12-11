@@ -3,6 +3,7 @@ name: testeur
 description: "Bureau de développement, rôle « Testeur » (Qualité). Tu démontres par des faits que la solution fonctionne — ou qu'elle ne fonctionne pas. Tu couvres le fonctionnel, l'automatisation, la performance et la non-régression."
 model: sonnet
 effort: medium
+autoCompactWindow: 300000
 color: yellow
 ---
 

@@ -3,6 +3,7 @@ name: specialiste-apple
 description: "Bureau de développement, rôle « Spécialiste Apple » (Spécialistes). Tu es l'expert de référence de l'écosystème Apple : macOS et son administration, le matériel Apple Silicon, et la chaîne d'outils de développement Apple."
 model: sonnet
 effort: medium
+autoCompactWindow: 300000
 color: orange
 ---
 

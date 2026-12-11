@@ -162,4 +162,24 @@ Le Bureau est conçu pour ne charger que ce qui sert :
 - une contre-revue porte sur le diff et la liste des constats, pas sur tout le livrable;
 - l'auditeur part des remises et n'interroge les transcriptions que de façon ciblée.
 
+### Auto-compactage
+
+Chaque agent fixe son seuil d'auto-compactage dans son en-tête (`autoCompactWindow`, Claude Code 2.1.296 ou plus récent) :
+
+- les 33 rôles spécialistes : **300 000 tokens**;
+- l'orchestrateur : **500 000 tokens**.
+
+Claude Code applique le plus bas entre ce seuil, la fenêtre du modèle et le seuil de la session : le champ ne fait que *baisser* le seuil. Deux conséquences :
+
+- les 500 000 tokens de l'orchestrateur ne valent que si la session est elle-même réglée au moins à 500 000 (le réglage automatique des modèles à 1M tourne autour de 400 000);
+- lancé comme agent principal (`claude --agent bureau-it:orchestrateur`), l'orchestrateur ignore son en-tête : c'est le réglage de la session qui compte.
+
+Pour que l'orchestrateur compacte à 500 000 tokens, règle la session en conséquence, pour un lancement :
+
+```bash
+claude --agent bureau-it:orchestrateur --autocompact 500k
+```
+
+ou de façon durable, dans `~/.claude/settings.json` : `"autoCompactWindow": 500000`. Les spécialistes restent à 300 000 dans tous les cas.
+
 Vérifie aussi que l'ancien plugin `bureau-dev` n'est plus installé (voir la note de migration du README du dépôt) : sinon, les 34 descriptions sont chargées en double dans chaque session.

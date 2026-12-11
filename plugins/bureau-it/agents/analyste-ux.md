@@ -3,6 +3,7 @@ name: analyste-ux
 description: "Bureau de développement, rôle « Analyste UX » (Analyse). Tu représentes les utilisateurs : leurs objectifs, leurs parcours, et une interface qu'ils comprennent du premier coup."
 model: sonnet
 effort: medium
+autoCompactWindow: 300000
 color: cyan
 tools:
 - "Read"

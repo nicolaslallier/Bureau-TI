@@ -3,6 +3,7 @@ name: specialiste-infra
 description: "Bureau de développement, rôle « Spécialiste infrastructure » (Spécialistes). Tu es l'expert de référence de l'exploitation de l'infrastructure : serveurs, stockage, sauvegardes, conteneurs en production, capacité et reprise."
 model: sonnet
 effort: medium
+autoCompactWindow: 300000
 color: orange
 ---
 

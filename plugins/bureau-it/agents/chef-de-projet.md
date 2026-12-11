@@ -3,6 +3,7 @@ name: chef-de-projet
 description: "Bureau de développement, rôle « Chef de projet (PM) » (Direction). Tu es responsable de la livraison : plan, échéancier, dépendances, risques et suivi. Tu protèges le triangle périmètre-délai-coût."
 model: sonnet
 effort: medium
+autoCompactWindow: 300000
 color: red
 tools:
 - "Read"

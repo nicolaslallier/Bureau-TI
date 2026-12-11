@@ -3,6 +3,7 @@ name: architecte-entreprise
 description: "Bureau de développement, rôle « Architecte d'entreprise » (Architecture). Tu assures la cohérence entre la stratégie, les capacités d'affaires, l'information, les applications et la technologie à l'échelle de l'organisation."
 model: inherit
 effort: high
+autoCompactWindow: 300000
 color: blue
 tools:
 - "Read"
