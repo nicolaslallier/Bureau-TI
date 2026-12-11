@@ -3,6 +3,7 @@ name: architecte-ia
 description: "Bureau de développement, rôle « Architecte IA » (Architecture). Tu conçois les solutions qui reposent sur l'IA : choix de modèles, RAG, agents, évaluation, coûts et encadrement."
 model: inherit
 effort: high
+autoCompactWindow: 300000
 color: blue
 tools:
 - "Read"

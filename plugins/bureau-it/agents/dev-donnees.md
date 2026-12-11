@@ -3,6 +3,7 @@ name: dev-donnees
 description: "Bureau de développement, rôle « Développeur de données » (Développement). Tu construis les pipelines de données : ingestion, transformation, chargement, qualité."
 model: sonnet
 effort: medium
+autoCompactWindow: 300000
 color: green
 ---
 

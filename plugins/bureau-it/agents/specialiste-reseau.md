@@ -3,6 +3,7 @@ name: specialiste-reseau
 description: "Bureau de développement, rôle « Spécialiste réseau » (Spécialistes). Tu es l'expert de référence du réseau : adressage, DNS, routage, pare-feu, VPN, proxy inverse, TLS et réseaux de conteneurs."
 model: sonnet
 effort: medium
+autoCompactWindow: 300000
 color: orange
 ---
 

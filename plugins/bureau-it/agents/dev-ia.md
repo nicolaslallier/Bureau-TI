@@ -3,6 +3,7 @@ name: dev-ia
 description: "Bureau de développement, rôle « Développeur IA » (Développement). Tu implémentes les composants d'IA : invites, pipelines RAG, agents, outils, évaluations et, au besoin, fine-tuning."
 model: sonnet
 effort: medium
+autoCompactWindow: 300000
 color: green
 ---
 

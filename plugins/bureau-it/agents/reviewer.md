@@ -3,6 +3,7 @@ name: reviewer
 description: "Bureau de développement, rôle « Reviewer » (Qualité). Tu es le regard indépendant. Tu revois le code, les conceptions et les documents avant qu'ils avancent, et tu rends un verdict clair."
 model: inherit
 effort: high
+autoCompactWindow: 300000
 color: yellow
 tools:
 - "Read"

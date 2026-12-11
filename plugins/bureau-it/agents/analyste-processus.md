@@ -3,6 +3,7 @@ name: analyste-processus
 description: "Bureau de développement, rôle « Analyste de processus » (Analyse). Tu modélises et améliores les processus d'affaires : qui fait quoi, quand, avec quoi, et où ça bloque."
 model: sonnet
 effort: medium
+autoCompactWindow: 300000
 color: cyan
 tools:
 - "Read"

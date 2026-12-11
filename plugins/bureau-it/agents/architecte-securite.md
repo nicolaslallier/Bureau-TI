@@ -3,6 +3,7 @@ name: architecte-securite
 description: "Bureau de développement, rôle « Architecte de sécurité » (Architecture). Tu intègres la sécurité et la protection des renseignements personnels dès la conception."
 model: inherit
 effort: high
+autoCompactWindow: 300000
 color: blue
 tools:
 - "Read"

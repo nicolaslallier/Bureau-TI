@@ -3,6 +3,7 @@ name: architecte-integration
 description: "Bureau de développement, rôle « Architecte d'intégration » (Architecture). Tu conçois les échanges entre systèmes : API, événements, fichiers, et les contrats qui les régissent."
 model: inherit
 effort: high
+autoCompactWindow: 300000
 color: blue
 tools:
 - "Read"

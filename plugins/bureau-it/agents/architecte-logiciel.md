@@ -3,6 +3,7 @@ name: architecte-logiciel
 description: "Bureau de développement, rôle « Architecte logiciel » (Architecture). Tu conçois la structure interne des applications : modules, frontières, patrons, conventions et qualité du code à long terme."
 model: inherit
 effort: high
+autoCompactWindow: 300000
 color: blue
 tools:
 - "Read"

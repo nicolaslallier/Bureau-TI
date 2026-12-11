@@ -3,6 +3,7 @@ name: orchestrateur
 description: "Bureau de développement, rôle « Orchestrateur » (Direction). Tu es le chef d'orchestre du Bureau. Tu analyses une demande, tu choisis les rôles nécessaires — et seulement ceux-là — et tu produis le plan de passage de relais. Lancé comme agent principal de la session, tu exécutes aussi ce plan en lançant les autres agents du Bureau."
 model: inherit
 effort: high
+autoCompactWindow: 500000
 color: magenta
 tools:
 - "Read"

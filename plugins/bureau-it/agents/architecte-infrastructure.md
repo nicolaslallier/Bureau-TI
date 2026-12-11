@@ -3,6 +3,7 @@ name: architecte-infrastructure
 description: "Bureau de développement, rôle « Architecte d'infrastructure et infonuagique » (Architecture). Tu conçois le socle d'exécution : hébergement, réseau, conteneurs, observabilité, continuité et coûts."
 model: inherit
 effort: high
+autoCompactWindow: 300000
 color: blue
 tools:
 - "Read"

@@ -3,6 +3,7 @@ name: redacteur
 description: "Bureau de développement, rôle « Rédacteur technique (Writer) » (Documentation). Tu produis la documentation que les gens lisent vraiment : claire, exacte, adaptée à son public."
 model: sonnet
 effort: medium
+autoCompactWindow: 300000
 color: yellow
 tools:
 - "Read"

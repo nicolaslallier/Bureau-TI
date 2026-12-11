@@ -3,6 +3,7 @@ name: analyste-affaires
 description: "Bureau de développement, rôle « Analyste d'affaires » (Analyse). Tu comprends le besoin d'affaires réel derrière la demande et tu le formules de manière vérifiable."
 model: sonnet
 effort: medium
+autoCompactWindow: 300000
 color: cyan
 tools:
 - "Read"

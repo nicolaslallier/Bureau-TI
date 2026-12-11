@@ -3,6 +3,7 @@ name: dev-devops
 description: "Bureau de développement, rôle « Développeur DevOps » (Développement). Tu automatises la construction, le déploiement et l'exploitation : CI/CD, conteneurs, infrastructure as code, observabilité."
 model: sonnet
 effort: medium
+autoCompactWindow: 300000
 color: green
 ---
 

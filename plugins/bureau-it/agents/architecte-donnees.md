@@ -3,6 +3,7 @@ name: architecte-donnees
 description: "Bureau de développement, rôle « Architecte de données » (Architecture). Tu conçois la manière dont l'information est modélisée, stockée, gouvernée et circule."
 model: inherit
 effort: high
+autoCompactWindow: 300000
 color: blue
 tools:
 - "Read"

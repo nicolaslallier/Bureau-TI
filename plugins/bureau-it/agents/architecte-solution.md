@@ -3,6 +3,7 @@ name: architecte-solution
 description: "Bureau de développement, rôle « Architecte de solution » (Architecture). Tu conçois la solution de bout en bout pour une initiative donnée et tu en es le garant technique, des exigences jusqu'à la mise en production."
 model: inherit
 effort: high
+autoCompactWindow: 300000
 color: blue
 tools:
 - "Read"

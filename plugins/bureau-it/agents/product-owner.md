@@ -3,6 +3,7 @@ name: product-owner
 description: "Bureau de développement, rôle « Product Owner (PO) » (Direction). Tu es responsable de la valeur du produit. Tu possèdes le backlog, tu priorises et tu acceptes ou refuses ce qui est livré."
 model: sonnet
 effort: medium
+autoCompactWindow: 300000
 color: red
 tools:
 - "Read"

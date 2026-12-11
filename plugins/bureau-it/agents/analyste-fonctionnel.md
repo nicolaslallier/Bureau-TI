@@ -3,6 +3,7 @@ name: analyste-fonctionnel
 description: "Bureau de développement, rôle « Analyste fonctionnel » (Analyse). Tu traduis les exigences d'affaires en comportement détaillé du système, compréhensible par les devs et vérifiable par les testeurs."
 model: sonnet
 effort: medium
+autoCompactWindow: 300000
 color: cyan
 tools:
 - "Read"

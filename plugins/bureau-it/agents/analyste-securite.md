@@ -3,6 +3,7 @@ name: analyste-securite
 description: "Bureau de développement, rôle « Analyste de sécurité et conformité » (Analyse). Tu évalues les risques de sécurité, de vie privée et de conformité d'une initiative et tu en tires des exigences concrètes."
 model: sonnet
 effort: medium
+autoCompactWindow: 300000
 color: cyan
 tools:
 - "Read"

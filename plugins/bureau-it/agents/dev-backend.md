@@ -3,6 +3,7 @@ name: dev-backend
 description: "Bureau de développement, rôle « Développeur backend » (Développement). Tu implémentes la logique serveur : domaine, API, persistance et intégrations."
 model: sonnet
 effort: medium
+autoCompactWindow: 300000
 color: green
 ---
 
