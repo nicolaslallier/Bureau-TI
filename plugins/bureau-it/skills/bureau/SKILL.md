@@ -39,22 +39,23 @@ Le code va dans le projet. Les documents (chartes, spécifications, architecture
 
 ## Parcours types
 
-L'orchestrateur décide (ou toi, pour un parcours de trois rôles ou moins), mais voici les parcours de référence. Retire tout rôle qui n'apporte rien à la demande.
+L'orchestrateur décide (ou toi, pour un parcours de trois rôles ou moins), mais voici les parcours de référence. Retire tout rôle qui n'apporte rien à la demande. Le `reviewer` n'y figure pas : il ne se lance que lorsque la personne le demande (voir les règles).
 
 | Type de demande | Parcours |
 |---|---|
-| Nouvelle initiative | `analyste-affaires` → `sponsor` (GO?) → `product-owner` → `architecte-solution` (+ architectes spécialisés en parallèle) → `chef-de-projet` → analystes → devs → `reviewer` → `testeur` → `redacteur` |
-| Nouvelle fonctionnalité | `product-owner` → `analyste-fonctionnel` → `analyste-organique` → dev(s) → `reviewer` → `testeur` → `redacteur` |
-| Correctif | `analyste-organique` (impact) → dev → `reviewer` → `testeur` |
-| Revue d'architecture | `architecte-solution` + architectes spécialisés concernés (parallèle) → `reviewer` |
+| Nouvelle initiative | `analyste-affaires` → `sponsor` (GO?) → `product-owner` → `architecte-solution` (+ architectes spécialisés en parallèle) → `chef-de-projet` → analystes → devs → `testeur` → `redacteur` |
+| Nouvelle fonctionnalité | `product-owner` → `analyste-fonctionnel` → `analyste-organique` → dev(s) → `testeur` → `redacteur` |
+| Correctif | `analyste-organique` (impact) → dev → `testeur` |
+| Revue d'architecture | `architecte-solution` + architectes spécialisés concernés (parallèle) |
 | Cadrage ou dossier d'affaires | `analyste-affaires` → `architecte-affaires` → `architecte-entreprise` → `sponsor` |
-| Documentation | `redacteur` → `reviewer` |
-| Diagnostic ou dépannage technique | le spécialiste du domaine (`specialiste-devops`, `specialiste-git`, `specialiste-reseau`, `specialiste-apple`, `specialiste-infra`) → dev concerné si un correctif de code s'impose → `reviewer` |
+| Documentation | `redacteur` |
+| Diagnostic ou dépannage technique | le spécialiste du domaine (`specialiste-devops`, `specialiste-git`, `specialiste-reseau`, `specialiste-apple`, `specialiste-infra`) → dev concerné si un correctif de code s'impose |
 | Rétrospective du Bureau | `auditeur` |
 
 ## Règles
 
 - Le plus petit bureau qui fait le travail. Ne lance pas un rôle « au cas où ».
+- Le `reviewer` est désactivé par défaut, parce qu'il coûte cher en tokens. Ne le mets dans un plan et ne le lance que si la personne le demande (« fais réviser », « passe au reviewer », « avec revue »). Sans lui, les points de contrôle et les boucles qui le citent ne s'appliquent pas; le testeur et la preuve TDD restent. Termine le parcours en rappelant en une ligne que le livrable n'a pas été révisé et que la personne peut demander le reviewer.
 - Passe à chaque agent un mandat autonome : objectif, intrants (chemins de fichiers, remises précédentes), livrable attendu, critère de fin.
 - Chaque agent termine par un bloc « Remise », enregistré tel quel dans un fichier. Transmets au rôle suivant le chemin de ce fichier, sans recopier la remise dans le mandat; un condensé peut la compléter, jamais la remplacer.
 - Les agents peuvent se consulter entre eux pour une précision (un dev interroge un architecte, le chef de projet interroge le PO), et consulter l'agent d'un autre plugin que leur mandat nomme (celui de l'étape 0, par exemple) pour un fait qu'eux ne peuvent pas relever : trois consultations au maximum par mandat, réponse seulement, aucun fichier modifié par l'agent consulté. Chaque remise liste ses consultations; vérifie qu'aucune ne contredit le plan ou un autre rôle avant de passer le relais.
