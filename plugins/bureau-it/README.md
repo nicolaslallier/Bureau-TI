@@ -160,7 +160,8 @@ Le Bureau est conçu pour ne charger que ce qui sert :
 - un parcours type de trois rôles ou moins est planifié directement par la session principale, sans orchestrateur;
 - les remises circulent par leur chemin de fichier (`docs/bureau/<initiative>/remises/`), pas recopiées dans les mandats;
 - une contre-revue porte sur le diff et la liste des constats, pas sur tout le livrable;
-- l'auditeur part des remises et n'interroge les transcriptions que de façon ciblée.
+- l'auditeur part des remises et n'interroge les transcriptions que de façon ciblée;
+- le `reviewer` est désactivé par défaut : il n'entre dans un plan que si tu le demandes (« fais réviser ça par le reviewer », « avec revue »).
 
 ### Auto-compactage
 
